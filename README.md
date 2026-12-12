@@ -10,8 +10,8 @@ I am an Identity and Access Management Specialist with two years of practical ex
 This portfolio showcases selected projects, operational documentation, and technical evidence demonstrating my approach to enterprise security.
 
 Core Competencies
-Administer user accounts, security groups and directory services in Active Directory and Microsoft Entra ID.
-Manage joiner, mover and leaver processes, including provisioning, access changes and deprovisioning.
+Administer user accounts, security groups, and directory services in Active Directory and Microsoft Entra ID.
+Manage joiner, mover, and leaver processes, including provisioning, access changes and deprovisioning.
 Implement role-based access control and multifactor authentication in line with approved access policies.
 Conduct periodic access reviews and support privileged access management.
 Process access requests, verify approvals and maintain auditable access records.
