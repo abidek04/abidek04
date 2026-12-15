@@ -1,7 +1,7 @@
 [Abidemi Dada]
 Identity and Access Management Specialist
 Identity Governance | Access Management | Enterprise Directory Services
-LinkedIn [www.linkedin.com/in/abidemi-dada-24a311238]· Email[abide.dada@gmail.com]
+LinkedIn https://www.linkedin.com/in/abidemi-dada-24a311238/· Email[abide.dada@gmail.com]
 <!-- TEMPLATE: Written for a professional with two years of experience. Publish the experience duration, responsibilities, tools, and projects only if accurate for you. Replace all placeholders and remove unsupported claims or unavailable repository links. -->
 
 Professional Summary
@@ -55,7 +55,7 @@ Education and Certifications
 [Degree or qualification — institution]
 [Relevant certification, if earned]
 Connect With Me
-LinkedIn [www.linkedin.com/in/abidemi-dada-24a311238]
+LinkedIn [https://www.linkedin.com/in/abidemi-dada-24a311238/]
 Email [abide.dada@gmail.com]
 
 
