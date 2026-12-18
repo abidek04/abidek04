@@ -50,8 +50,16 @@ Active Directory · Microsoft Entra ID · RBAC · MFA · PAM
 
 ## Professional Experience
 
-**\[IAM Analyst] — \[Halisans Organization\]**  
-\[December 2026\] – \[Present\]
+Identity and Access Management (IAM) Analyst
+Halisans Technologies
+-	Executed employee onboarding and identity provisioning activities across seven enterprise platforms, including Microsoft Entra ID, Zoho Mail, Jira Service Management, Microsoft Defender, Microsoft Sentinel, Qualys VMDR and Action1.
+-	Managed access requests through Jira, ensuring appropriate authorization and compliance with established Service Level Agreements (SLAs).
+-	Implemented Role-Based Access Control (RBAC) and the principle of least privilege by assigning permissions based on approved business roles and responsibilities.
+-	Configured security group memberships, application access and applicable Multi-Factor Authentication (MFA) requirements.
+-	Maintained a centralized Identity and Access Register to ensure accountability, traceability and audit readiness.
+-	Validated provisioned identities and permissions against the organization's RBAC and Entitlement Matrix.
+-	Supported GRC compliance assessments by providing access provisioning records and supporting evidence aligned with ISO 27001 and NIST SP 800-53 controls
+
 
 - \[Describe a responsibility, the action you took and its outcome.\]  
 - \[Describe a security project and your contribution.\]  
