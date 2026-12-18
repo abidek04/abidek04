@@ -29,6 +29,7 @@ This portfolio showcases selected projects, operational documentation, and techn
 
 | Project | Key deliverables | Repository |
 | :---- | :---- | :---- |
+|CyberSecurity Control Mapping Framework | NIST 800-53, ISO 27001, CIS CONTROL| [View Project](https://github.com/abidek04/Cyber-Security-Control-Mapping-Framework)
 | Enterprise Directory Administration | Directory configuration, user and group inventory | [View project](https://github.com/YOUR-USERNAME/directory-services) |
 | Identity Lifecycle Management | Joiner, mover and leaver workflows; provisioning evidence | [View project](https://github.com/YOUR-USERNAME/identity-lifecycle) |
 | Role-Based Access Control and MFA | RBAC matrix and authentication configuration | [View project](https://github.com/YOUR-USERNAME/access-management) |
